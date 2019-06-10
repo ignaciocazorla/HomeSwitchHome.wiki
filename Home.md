@@ -4,6 +4,11 @@
 ***
 ## Updates
 ### Ultima actualización
+* ### Vistas generales
+  Se ajustaron correctamente los estilos.
+* ### React Router agregado
+  Genera las vistas dinámicamente de forma correcta.
+***
 * ### Login del administrador terminado.
   Permitirá al administrador ingresar a traves de una URL con el código de acceso asociado.
 ***
