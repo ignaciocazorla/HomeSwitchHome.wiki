@@ -15,14 +15,16 @@ HomeSwithHome es un sistema web para el alquiler de propiedades. Se ofrecen resi
   Es posible para un administrador cambiar el estado de suscripción de un usuario normal de estándar a premium y viceversa.
 * ### Posibilidad de ingreso con código fijo(Admin).
 * ### Inicio y cierre de sesión funcionando.
+* ### Creación de reservas automáticas.
+  A la par de la creación de las semanas es posible crear las reservas (que son la primer instancia para adquirir el alquiler de una propiedad. Esta capacidad estará disponible solo para los usuarios premium, los usuarios estándar no pueden ver nada relacionado con las reservas).
   Un usuario puede logearse con su email y contraseña y puede salir del sistema de manera correcta.
 * ### ABM de propiedades finalizado.
 * ### Vistas generales
   Se ajustaron correctamente los estilos.
 * ### React Router agregado
   Genera las vistas dinámicamente de forma correcta.
-* ### Login del administrador terminado.
-  Permitirá al administrador ingresar a traves de una URL con el código de acceso asociado.
+* ### Creación de semanas.
+  Se crean las semanas que representan las fechas disponibles de una propiedad.
 * ABM de propiedades y de subastas.
   Se crearon consultas sobre la base de datos para obtener, crear y borrar datos sobre las propiedades y las subastas. 
 
