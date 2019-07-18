@@ -1,6 +1,6 @@
 # HomeSwitchHome wiki!
 
-##Introducción
+## Introducción
 HomeSwithHome es un sistema web para el alquiler de propiedades. Se ofrecen residencias de la empresa del mismo nombre ubicadas en diferentes puntos del país (Argentina). Se disponen de distintos tipos de usuario y se ofrecen tres instancias para obtener una propiedad.
 
 ***
