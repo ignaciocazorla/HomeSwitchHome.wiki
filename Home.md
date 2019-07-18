@@ -10,7 +10,7 @@ HomeSwithHome es un sistema web para el alquiler de propiedades. Se ofrecen resi
   Esta funcionalidad permitirá pasar una reserva disponible a no disponible, para luego llevar a la semana en cuestión a encontrarse en modo de subasta.
 ***
 * ### Vista de detalles de una propiedad.
-  EL sistema es capaz de mostrar en detalle los datos de una propiedad. 
+  El sistema es capaz de mostrar en detalle los datos de una propiedad. 
 * ### Cambiar el tipo de suscripcion de un usuario.
   Es posible para un administrador cambiar el estado de suscripción de un usuario normal de estándar a premium y viceversa.
 * ### Posibilidad de ingreso con código fijo(Admin).
